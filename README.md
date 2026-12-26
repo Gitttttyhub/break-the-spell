@@ -277,4 +277,27 @@
 * IPA is direct install, not App Store.
 
 
+---
+
+#### PurposeGate: Focus Gates
+- [App Store](https://apps.apple.com/us/app/purposegate-focus-gates/id6835617173)
+- [Website](https://purposegate.com)
+##### Features
+* Delay and a question ("what did you mean to do?") before a chosen app opens
+* Configurable schedule: gates start and end on their own, even when the app is closed
+* Short unlocks, with a longer delay after each unlock that day
+* Strict block (Pro)
+* Daily limits
+* Focus timer
+* Streaks with a rest day
+##### Cost
+* Free to download. The free plan blocks apps and runs schedules.
+* Pro is $17.99 a month or $89.99 a year, with a 7-day free trial.
+##### Permissions
+* Screen Time access (Apple's FamilyControls). iOS 17 or later.
+* Network Required: Not for blocking or the focus timer. The optional coach, sync and purchases use the network.
+* Account: optional. Sharing app usage with the coach is off by default. [Privacy policy](https://purposegate.com/privacy).
+##### Editors Note
+* Entry added by the developer.
+
 <!-- END CONTENT -->
