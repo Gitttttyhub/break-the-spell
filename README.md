@@ -237,6 +237,23 @@
 * Also ships an iOS 16+ build with FamilyControls / ManagedSettings denyAppRemoval and DeviceActivity.
 * Useful for parents who want WeChat chat open but Channels/Moments closed.
 
+#### ReClaim: Focus & Screen Time
+- [Play Store](https://play.google.com/store/apps/details?id=com.reclaim.launcher)
+- [Website](https://www.tryreclaim.io)
+##### Features
+* Launcher replacement with a text-only home screen showing a clock and the apps the user chooses
+* Alphabetical app list without icons
+* Intention reminders that ask how long you intend to use an app before it opens
+* Timed app blocks and recurring scheduled blocks
+* Daily and weekly app limits
+* Hidden apps with optional challenges
+##### Cost
+* Free! No ads, sponsorships, or subscriptions.
+##### Permissions
+* Network Required: No. Blocking, limits, and reminders run with no network.
+* Optional Accessibility Service, turned on by the user, to enforce blocks, reminders, and limits for apps opened outside the launcher.
+##### Editors Note
+
 ---
 
 ### Built in Features
